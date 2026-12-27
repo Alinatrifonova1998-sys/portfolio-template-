@@ -1,0 +1,10 @@
+node_modules
+dist
+.claude
+.vercel
+.env*
+.DS_Store
+
+# Рабочие материалы остаются на компьютере
+*.md
+design-assets
